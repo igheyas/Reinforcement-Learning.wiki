@@ -12,7 +12,7 @@ Topics
 
 [Markov Decision Processes (MDPs): states, actions, rewards, transitions](https://github.com/igheyas/Reinforcement-Learning/wiki/MDP)
 
-Policy vs value functions; return and discounting
+[Policy vs value functions; return and discounting](https://github.com/igheyas/Reinforcement-Learning/wiki/Policy-Vs-Value-Functions)
 
 Bellman equations (optimality & evaluation)
 
