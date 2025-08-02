@@ -14,7 +14,7 @@ Topics
 
 [Policy vs value functions; return and discounting](https://github.com/igheyas/Reinforcement-Learning/wiki/Policy-Vs-Value-Functions)
 
-Bellman equations (optimality & evaluation)
+[Bellman equations (optimality & evaluation)](https://github.com/igheyas/Reinforcement-Learning/wiki/Bellman-equation)
 
 Core Reading
 
