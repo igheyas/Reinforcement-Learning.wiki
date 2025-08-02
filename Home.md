@@ -10,7 +10,7 @@ Part I: Classical Reinforcement Learning (Weeks 1–6)
 Weeks 1–2: Foundations of RL
 Topics
 
-Markov Decision Processes (MDPs): states, actions, rewards, transitions
+[Markov Decision Processes (MDPs): states, actions, rewards, transitions](https://github.com/igheyas/Reinforcement-Learning/wiki/MDP)
 
 Policy vs value functions; return and discounting
 
