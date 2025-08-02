@@ -75,3 +75,11 @@ When we say:
 
 <img width="1336" height="152" alt="image" src="https://github.com/user-attachments/assets/01f113f2-4f60-4be4-89fc-9a4c49753d23" />
 <img width="1620" height="678" alt="image" src="https://github.com/user-attachments/assets/97fd7361-2d85-4f71-bba1-131d1ac63ff6" />
+
+In Bellman evaluation, we’re just measuring how good a fixed policy is.
+
+But in Bellman optimality, we’re choosing the best actions so we can get the highest total reward from each state.
+
+That’s why we take the max — to always pick the best possible action at every step.
+
+✅ Ready for Step 4: Bellman equation for Q-values (state–action value)?
