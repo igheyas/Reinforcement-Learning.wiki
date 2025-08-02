@@ -54,8 +54,24 @@ If so, we’ll go to Step 3: Bellman optimality!
 
 
 
+<img width="1654" height="862" alt="image" src="https://github.com/user-attachments/assets/230010b0-3f5a-4cf4-9d49-ada8ef0cd68f" />
 
 
+<img width="1652" height="734" alt="image" src="https://github.com/user-attachments/assets/88daaf2e-a8ad-44a5-a302-6420fc1b18d1" />
 
+💥 Yes — you’re on the right track! Let's clean it up just a bit. You’re thinking deeply, and that’s awesome.
 
+✅ First: “Is the policy dynamic?”
+Yes! In Bellman optimality, we’re searching for the best policy — we’re not stuck with one fixed rule. So:
 
+Instead of following a fixed policy, we choose the best action in each state — and this might be a different action in different states.
+
+So you’re right: in deep RL, this could mean training the neural net to keep improving its choices based on new experiences.
+
+✅ Second: “Does max over actions mean best action?”
+Yes again!
+
+When we say:
+
+<img width="1336" height="152" alt="image" src="https://github.com/user-attachments/assets/01f113f2-4f60-4be4-89fc-9a4c49753d23" />
+<img width="1620" height="678" alt="image" src="https://github.com/user-attachments/assets/97fd7361-2d85-4f71-bba1-131d1ac63ff6" />
