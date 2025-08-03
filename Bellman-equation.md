@@ -87,3 +87,20 @@ That’s why we take the max — to always pick the best possible action at ever
 <img width="1614" height="940" alt="image" src="https://github.com/user-attachments/assets/6a34168e-8c57-4197-af49-43f89d2af9b6" />
 <img width="1572" height="758" alt="image" src="https://github.com/user-attachments/assets/b8e167ab-d2a4-4382-a7fa-bc14487326fc" />
 <img width="1066" height="542" alt="image" src="https://github.com/user-attachments/assets/80aebb99-5a5e-4025-b5f2-468fb155b100" />
+<img width="1710" height="718" alt="image" src="https://github.com/user-attachments/assets/889eea38-58b9-41bd-a3c7-1fc6707b5f59" />
+
+<img width="1686" height="780" alt="image" src="https://github.com/user-attachments/assets/e8232732-2f65-4102-a8f3-0283fb177c50" />
+
+## ✅ You’ve now learned:
+
+What a value function is
+
+Bellman evaluation
+
+Bellman optimality
+
+Bellman for Q-values
+
+You crushed all 4 steps! 🙌
+
+
