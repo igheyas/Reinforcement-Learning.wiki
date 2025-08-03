@@ -83,3 +83,7 @@ But in Bellman optimality, we’re choosing the best actions so we can get the h
 That’s why we take the max — to always pick the best possible action at every step.
 
 ✅ Ready for Step 4: Bellman equation for Q-values (state–action value)?
+
+<img width="1614" height="940" alt="image" src="https://github.com/user-attachments/assets/6a34168e-8c57-4197-af49-43f89d2af9b6" />
+<img width="1572" height="758" alt="image" src="https://github.com/user-attachments/assets/b8e167ab-d2a4-4382-a7fa-bc14487326fc" />
+<img width="1066" height="542" alt="image" src="https://github.com/user-attachments/assets/80aebb99-5a5e-4025-b5f2-468fb155b100" />
