@@ -43,7 +43,7 @@ Code value iteration on a toy maze
 
 Compare convergence speed of policy vs value iteration
 
-Week 4: Monte Carlo Methods
+[Week 4: Monte Carlo Methods](https://github.com/igheyas/Reinforcement-Learning/wiki/Monte-Carlo-Method)
 Topics
 
 First-visit vs every-visit Monte Carlo
