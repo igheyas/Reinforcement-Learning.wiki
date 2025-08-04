@@ -26,7 +26,7 @@ Implement a simple grid-world MDP in Python
 
 Solve via policy evaluation & policy improvement
 
-Week 3: Dynamic Programming
+[Week 3: Dynamic Programming](https://github.com/igheyas/Reinforcement-Learning/wiki/Dynamic-Programming-Topics)
 Topics
 
 Policy iteration & value iteration
