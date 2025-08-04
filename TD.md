@@ -48,3 +48,40 @@ Why might TD(λ) be helpful in long episodes with delayed rewards (where reward 
 <img width="1734" height="776" alt="image" src="https://github.com/user-attachments/assets/e65a5613-a484-4471-9311-08cd853c5e22" />
 Ready for Step 3: What is SARSA?
 We’ll learn how to apply TD ideas to action-values next.
+
+# SARSA
+<img width="1608" height="936" alt="image" src="https://github.com/user-attachments/assets/8d3740d7-c1fe-45a1-abe1-70ef58fc7b4f" />
+<img width="1784" height="918" alt="image" src="https://github.com/user-attachments/assets/2d5cae49-88ba-41b5-8d9c-3395071cc114" />
+
+Yes — exactly! 🎯 Let's make that idea super clear:
+
+## ✅ SARSA learns from what really happened:
+It uses the action the agent actually took (which may be random, due to ε-greedy exploration), not the best possible action.
+
+So if the agent explores, SARSA learns the value of being exploratory — it reflects real behavior.
+
+That’s why it’s called on-policy.
+
+## 📌 Why this matters:
+
+If your agent is still exploring, SARSA learns:
+
+“What happens if I keep exploring like this?”
+
+Whereas Q-learning (coming next) says:
+
+“What would happen if I always picked the best action?”
+
+✅ Ready for Step 4: Q-learning (off-policy)?
+
+
+<img width="1582" height="934" alt="image" src="https://github.com/user-attachments/assets/2b042154-533f-43a5-b0a6-4a9eaece6e4d" />
+
+<img width="1782" height="800" alt="image" src="https://github.com/user-attachments/assets/2c7e1eb9-ffd6-4e61-a2dd-15293592f0c8" />
+
+<img width="1390" height="892" alt="image" src="https://github.com/user-attachments/assets/16ec561b-2f63-4bb4-ab81-174a173c0ccc" />
+
+<img width="1688" height="816" alt="image" src="https://github.com/user-attachments/assets/1afcaa0f-d5ec-42b9-a456-e2a8a936b7f3" />
+
+<img width="1774" height="900" alt="image" src="https://github.com/user-attachments/assets/ee5270ce-487e-4c3a-8ff5-fb69c0f3509e" />
+
