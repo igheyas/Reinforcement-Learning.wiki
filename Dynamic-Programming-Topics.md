@@ -31,3 +31,13 @@ What assumption does dynamic programming make that lets us do that?
 <img width="1644" height="1070" alt="image" src="https://github.com/user-attachments/assets/0e2e6380-29b2-439a-bf90-47aa411f5d34" />
 👉 Your turn:
 If two actions lead to similar expected rewards, how do you think the policy decides between them?
+
+<img width="1610" height="592" alt="image" src="https://github.com/user-attachments/assets/380f7fa3-48fc-4db8-8e06-fd1d1c9a1691" />
+<img width="1294" height="882" alt="image" src="https://github.com/user-attachments/assets/656dd651-8348-4f0a-8087-97733bc3da3b" />
+## 🔁 In practice:
+Value iteration is often better for small problems
+
+Policy iteration may be faster when evaluation is efficient
+
+### ## 👉 Final reflection:
+Why might value iteration be preferred in large state spaces, even if policy iteration uses fewer total iterations?
