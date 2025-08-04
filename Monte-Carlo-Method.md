@@ -27,3 +27,27 @@ Both methods estimate value by averaging returns after visiting a state — but 
 <img width="1294" height="506" alt="image" src="https://github.com/user-attachments/assets/ea4e5768-1653-4928-8567-aa910cefab2a" />
 <img width="1258" height="610" alt="image" src="https://github.com/user-attachments/assets/7363c9ae-5221-4367-b22e-8af437021be3" />
 <img width="1702" height="490" alt="image" src="https://github.com/user-attachments/assets/a27a20c0-60b7-409b-be01-21a06cdf0586" />
+
+## 🔹 On-Policy Learning
+Learn about a policy by following that same policy.
+
+Example: You follow an ε-greedy policy, and you evaluate that exact ε-greedy policy.
+
+This is how Monte Carlo control and SARSA work.
+
+📌 You behave and learn from the same policy.
+
+## 🔹 Off-Policy Learning
+Learn about a target policy, but follow a different behavior policy to collect data.
+
+You might behave randomly or explore a lot...
+
+But you’re learning what would happen if you followed a better (greedy) policy.
+
+This is how Q-learning and importance sampling work.
+
+📌 You learn from one, but behave with another.
+
+👉 Here’s the key question for you:
+
+Why might we want to behave differently (more randomly) than the policy we are trying to learn about?
