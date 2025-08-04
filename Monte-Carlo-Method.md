@@ -16,3 +16,10 @@ Why might Monte Carlo methods be useful when we don’t know the MDP model?
 
 <img width="1552" height="650" alt="image" src="https://github.com/user-attachments/assets/0a3e76ef-d4c1-4bf4-9a08-2aa36d065ff1" />
 So YES — over many episodes, every time you see a state or state–action, you record the total return after that point, and average all those to estimate value.
+
+## ✅ Step 2: First-Visit vs Every-Visit Monte Carlo
+Both methods estimate value by averaging returns after visiting a state — but the difference is how often they update per episode.
+<img width="1748" height="930" alt="image" src="https://github.com/user-attachments/assets/0b2eae8c-caa9-450f-96bd-f1c5d31656fa" />
+
+<img width="1736" height="910" alt="image" src="https://github.com/user-attachments/assets/4407d7c5-dcdd-4441-a64a-baa2a7746946" />
+
