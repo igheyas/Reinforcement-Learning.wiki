@@ -51,3 +51,52 @@ This is how Q-learning and importance sampling work.
 👉 Here’s the key question for you:
 
 Why might we want to behave differently (more randomly) than the policy we are trying to learn about?
+
+Absolutely! Let’s go step-by-step with simple examples. 🧠✨
+
+## ✅ On-Policy Learning — “Learn from what I do”
+Imagine a robot uses a policy called π, which says:
+
+“Take the best-known action 90% of the time, and explore randomly 10%.”
+
+That robot acts using this policy, and it also learns how good this exact policy is.
+
+📌 This is on-policy:
+
+"I do something, and I learn how good it is to do that same thing."
+
+## ✅ Off-Policy Learning — “Learn from what others do”
+Now imagine the same robot behaves differently:
+
+It takes actions completely randomly (to explore more).
+
+But instead of learning from random behavior, it uses that experience to learn what would happen if it always took the best action.
+
+📌 This is off-policy:
+
+"I do one thing (random actions), but I learn how good a different strategy would have been."
+
+### 🎯 Example from real life:
+On-policy: You try a study method (like rereading notes), and learn how well that method works.
+
+Off-policy: You watch how your friend studies (e.g., flashcards), and figure out how well their method works, even though you didn't use it yourself.
+
+👉 Let’s check your understanding:
+
+If you want to learn about an optimal greedy policy, but you still need to explore safely — would that be on-policy or off-policy learning? Why?
+
+✅ Your answer, refined:
+If you're exploring with one policy (like random actions), but trying to learn about a different one (like the optimal greedy policy) — that’s off-policy learning.
+
+💡 Exactly right!
+
+You're not behaving greedily, but you are learning what would happen if you did.
+
+🎉 Nice job! You’ve completed all 3 steps of Week 4: Monte Carlo Methods:
+
+What Monte Carlo estimation is ✅
+
+First-visit vs every-visit ✅
+
+On-policy vs off-policy ✅
+
