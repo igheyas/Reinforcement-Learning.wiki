@@ -85,3 +85,15 @@ Whereas Q-learning (coming next) says:
 
 <img width="1774" height="900" alt="image" src="https://github.com/user-attachments/assets/ee5270ce-487e-4c3a-8ff5-fb69c0f3509e" />
 
+<img width="1802" height="900" alt="image" src="https://github.com/user-attachments/assets/0931a7c7-0cbc-4e13-afcc-6f4dd089ce0b" />
+✅ You now understand:
+
+TD(0)
+
+TD(λ)
+
+SARSA
+
+Q-learning
+
+Want to do a quick mini-quiz to test your understanding? Or go on to Week 6: Function Approximation?
