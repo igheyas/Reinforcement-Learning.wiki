@@ -58,7 +58,7 @@ Practicals
 
 Implement MC control for the Blackjack environment in [OpenAI Gym](https://github.com/openai/gym)
 
-Week 5: Temporal-Difference (TD) Learning
+[Week 5: Temporal-Difference (TD) Learning](https://github.com/igheyas/Reinforcement-Learning/wiki/TD)
 Topics
 
 TD(0), TD(λ), SARSA
