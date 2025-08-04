@@ -23,3 +23,7 @@ Both methods estimate value by averaging returns after visiting a state — but 
 
 <img width="1736" height="910" alt="image" src="https://github.com/user-attachments/assets/4407d7c5-dcdd-4441-a64a-baa2a7746946" />
 
+<img width="1112" height="898" alt="image" src="https://github.com/user-attachments/assets/c4ceaaba-07a3-44af-9eff-a6dcc8f41b6a" />
+<img width="1294" height="506" alt="image" src="https://github.com/user-attachments/assets/ea4e5768-1653-4928-8567-aa910cefab2a" />
+<img width="1258" height="610" alt="image" src="https://github.com/user-attachments/assets/7363c9ae-5221-4367-b22e-8af437021be3" />
+<img width="1702" height="490" alt="image" src="https://github.com/user-attachments/assets/a27a20c0-60b7-409b-be01-21a06cdf0586" />
