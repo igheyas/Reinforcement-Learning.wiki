@@ -39,5 +39,12 @@ That’s why TD(0) is widely used in online RL where you don’t want to wait fo
 (We’ll see how it blends Monte Carlo and TD(0) using “eligibility traces.”)
 
 
+<img width="886" height="908" alt="image" src="https://github.com/user-attachments/assets/3efdacf4-fb95-4150-b739-7c446cf63678" />
 
 
+<img width="1614" height="684" alt="image" src="https://github.com/user-attachments/assets/645ec0c2-4192-4c42-8903-92fe994cbef3" />
+👉 Can you guess:
+Why might TD(λ) be helpful in long episodes with delayed rewards (where reward only comes at the end)?
+<img width="1734" height="776" alt="image" src="https://github.com/user-attachments/assets/e65a5613-a484-4471-9311-08cd853c5e22" />
+Ready for Step 3: What is SARSA?
+We’ll learn how to apply TD ideas to action-values next.
