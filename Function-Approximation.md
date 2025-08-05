@@ -66,3 +66,59 @@ This creates generalization
 <img width="1830" height="590" alt="image" src="https://github.com/user-attachments/assets/fa24c34d-46ca-4e6b-941f-ca7e7deab908" />
 
 <img width="1766" height="1108" alt="image" src="https://github.com/user-attachments/assets/e63a34ff-f4d1-496f-ab9e-557710d03b56" />
+
+Nice try! You're thinking in the right direction — but let’s sharpen it. 🔍
+
+❌ Not quite:
+Tile coding and Fourier features don’t necessarily reduce dimensionality.
+In fact, they often increase it!
+
+So why use them?
+
+✅ The real reason:
+They help create useful, expressive features that make learning easier for linear models.
+
+Tile coding gives local sensitivity: similar states activate similar tiles.
+
+Fourier features give smooth variation: they help model functions that change gradually over space.
+
+🧠 This lets linear models approximate nonlinear value functions — even though the model is still linear!
+
+Think of them as:
+
+"Feature expanders" — they make the input more powerful for learning, not smaller.
+
+Ready for Step 3: Eligibility Traces & λ-returns?
+This brings back TD(λ) in function approximation.
+
+<img width="1384" height="602" alt="image" src="https://github.com/user-attachments/assets/a49bf909-5cad-4bc4-a8c4-3df590ce68c5" />
+
+<img width="1764" height="664" alt="image" src="https://github.com/user-attachments/assets/7343b292-d378-4fe6-9c23-344bb0547611" />
+<img width="1428" height="574" alt="image" src="https://github.com/user-attachments/assets/f0d51158-5324-4485-926b-114d3e82e518" />
+
+
+📌 Result:
+
+More features get updated, and they get credit based on how recently they were active.
+
+This helps:
+
+Credit long-term dependencies
+
+Speed up learning
+
+Blend short- and long-term learning like TD(λ)
+
+👉 Your turn:
+
+Why might updating multiple past features (instead of just one) help in environments with delayed rewards?
+
+
+
+
+
+
+
+
+
+
