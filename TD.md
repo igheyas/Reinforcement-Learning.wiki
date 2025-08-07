@@ -219,3 +219,7 @@ Student1: "So let's suppose Robot was a state S and it randomly selected an acti
 Teacher G:
 
 <img width="1744" height="806" alt="image" src="https://github.com/user-attachments/assets/c5026f8f-2533-4b6c-8280-680f1260926f" />
+<img width="1644" height="892" alt="image" src="https://github.com/user-attachments/assets/b456f637-6b78-459e-934f-841c4abe3008" />
+<img width="1720" height="710" alt="image" src="https://github.com/user-attachments/assets/a6af116c-1ff2-4807-b702-d2753670ff4d" />
+<img width="1672" height="678" alt="image" src="https://github.com/user-attachments/assets/37d524a2-8470-4c1f-9ef9-df02a7e89479" />
+<img width="1622" height="574" alt="image" src="https://github.com/user-attachments/assets/fc6a56de-89e9-48fd-ab43-ee22fdf88c35" />
