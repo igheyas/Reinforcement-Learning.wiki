@@ -101,7 +101,7 @@ First-visit vs every-visit ✅
 On-policy vs off-policy ✅
 ---
 
-### Student1: Ok before proceeding further lets work on a few confusions I have on the what I have learnt so far--what is the difference between SARSA and Q-learning? Q learning always takes the next best approach it things and learn from it--right?
+### Student1: Ok before proceeding further lets work on a few confusions I have on the what I have learnt so far--what is the difference between SARSA and Q-learning? Q learning always takes the next best approach it thinks and learn from it--right?
 
 ### Teacher_C: Yes — great question! Let’s clear up the difference between SARSA and Q-learning clearly and simply. 🌟
 
