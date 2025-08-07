@@ -50,3 +50,13 @@ Teacher C:
 
 <img width="1488" height="792" alt="image" src="https://github.com/user-attachments/assets/0827d8b7-9738-49d8-ab02-4d7539059497" />
 <img width="1560" height="626" alt="image" src="https://github.com/user-attachments/assets/5444df25-a4e6-4dc9-b818-6dbb89b33230" />
+<img width="1770" height="684" alt="image" src="https://github.com/user-attachments/assets/be468131-00b0-43d3-9647-ea9621bc4c06" />
+<img width="1790" height="698" alt="image" src="https://github.com/user-attachments/assets/9cb2bd2d-bde4-437e-a831-d2557033ae32" />
+
+Student: what is prediction (LHS) and target calculation (RHS).
+
+
+<img width="1666" height="888" alt="image" src="https://github.com/user-attachments/assets/f4298d25-93e0-47dc-84c0-d82e798d5bb9" />
+<img width="1012" height="506" alt="image" src="https://github.com/user-attachments/assets/2caa0faf-5950-4ce9-8bef-34225135a571" />
+<img width="1754" height="536" alt="image" src="https://github.com/user-attachments/assets/6e2e8a27-1e18-4ab6-b8f6-e8dfd6ab8b95" />
+<img width="1632" height="686" alt="image" src="https://github.com/user-attachments/assets/7a114f6a-313b-4adb-ac23-ad8c7d857be0" />
