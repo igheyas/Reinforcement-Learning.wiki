@@ -99,4 +99,24 @@ What Monte Carlo estimation is ✅
 First-visit vs every-visit ✅
 
 On-policy vs off-policy ✅
+---
+
+### Student1: Ok before proceeding further lets work on a few confusions I have on the what I have learnt so far--what is the difference between SARSA and Q-learning? Q learning always takes the next best approach it things and learn from it--right?
+
+### Teacher_C: Yes — great question! Let’s clear up the difference between SARSA and Q-learning clearly and simply. 🌟
+
+<img width="1612" height="688" alt="image" src="https://github.com/user-attachments/assets/f847ffa6-b123-454a-a5ca-3e2c0a0dbcb0" />
+
+###  Summary in your words:
+SARSA = “Learn from what I actually did”
+
+Q-learning = “Learn from what I should have done (best action)”
+
+### 🎯 So yes — you're right:
+Q-learning always learns from the next best action, even if it didn't take it.
+
+That’s what makes it off-policy — it behaves randomly sometimes, but learns as if it acted greedily.
+
+### 👉 Question for you:
+Can you think of a situation where SARSA might be safer than Q-learning?
 
