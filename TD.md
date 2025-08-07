@@ -161,3 +161,12 @@ Teacher G: <html>
 <img width="1642" height="344" alt="image" src="https://github.com/user-attachments/assets/3b6df978-7b6e-41ff-b422-739f9f579cbf" />
 <img width="1636" height="876" alt="image" src="https://github.com/user-attachments/assets/333fe222-be75-480b-ae85-7d12c705934d" />
 <img width="1616" height="220" alt="image" src="https://github.com/user-attachments/assets/ce9fc754-6c79-4878-84b6-80d716041478" />
+
+
+Student1: So what I understand in Q learning it may randomly select an approach during training and based on its experience it estimates what could be the possible he should have taken. SARSA learns from the estimated best possible action it has taken and based on the reward it just its model for estimating the best possible solution---am I correct?
+
+<img width="1728" height="520" alt="image" src="https://github.com/user-attachments/assets/c3134187-2920-4642-a745-8d7611725636" />
+
+<img width="1672" height="582" alt="image" src="https://github.com/user-attachments/assets/8ee4fbec-e896-403f-b5fc-385633b4c581" />
+<img width="1676" height="688" alt="image" src="https://github.com/user-attachments/assets/43a28c90-b40a-4de1-9f5d-63ee8a6f1a6f" />
+<img width="1666" height="710" alt="image" src="https://github.com/user-attachments/assets/785dd0ba-971e-4d80-9aab-212d2fee9f6f" />
