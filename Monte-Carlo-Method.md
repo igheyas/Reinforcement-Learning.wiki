@@ -120,3 +120,42 @@ That’s what makes it off-policy — it behaves randomly sometimes, but learns 
 ### 👉 Question for you:
 Can you think of a situation where SARSA might be safer than Q-learning?
 
+Student1: no you explain
+Teacher_C:Great! Let me walk you through it. 🧠
+
+### ✅ When is SARSA safer than Q-learning?
+Imagine an agent is learning to walk on a cliff edge (like in the Cliff Walking environment from Sutton & Barto). If it falls off the cliff, it gets a huge negative reward.
+
+Now compare:
+### 🔹 Q-learning:
+Learns the optimal greedy path — right along the edge of the cliff (it gives the highest reward)
+
+But during exploration (ε-greedy), it might randomly step off the cliff
+
+Q-learning ignores that risk when learning, because it assumes greedy behavior
+
+📌 Risky during training
+
+🔹###  SARSA:
+Learns the value of the actual exploratory behavior
+
+It sees that exploring near the cliff is dangerous
+
+So it learns to take a safer path, even if it's a little longer
+
+### 📌 Safer during training
+
+So:
+
+SARSA is better when exploration itself is risky, because it learns about the real (ε-greedy) behavior.
+
+Want to try a small quiz question to test your understanding of SARSA vs Q-learning? Or keep going to Week 7 (Deep Q-Networks)?
+
+
+
+
+
+
+
+
+
