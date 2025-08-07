@@ -73,7 +73,7 @@ Practicals
 
 Compare SARSA vs Q-learning on the Cliff-Walking task
 
-Week 6: Function Approximation & Eligibility Traces
+[Week 6: Function Approximation & Eligibility Traces](https://github.com/igheyas/Reinforcement-Learning/wiki/Function-Approximation)
 Topics
 
 Linear function approximation (tile coding, Fourier features)
