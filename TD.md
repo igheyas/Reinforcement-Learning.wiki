@@ -201,3 +201,21 @@ Student1: So let's suppose Robot was a state S and it randomly selected an actio
 
 Teacher P:
 <img width="1542" height="708" alt="image" src="https://github.com/user-attachments/assets/b16f797d-a38b-4b2e-b857-09a6a856f8e4" />
+
+<img width="1506" height="318" alt="image" src="https://github.com/user-attachments/assets/65684ddb-6650-4918-8653-0cd09bab34ff" />
+
+<img width="1674" height="878" alt="image" src="https://github.com/user-attachments/assets/ff566958-6f45-422c-be67-13b630e7f330" />
+<img width="1568" height="312" alt="image" src="https://github.com/user-attachments/assets/c1371055-72fb-452b-81a3-007ff2f2c2d7" />
+
+Student1: "So let's suppose Robot was a state S and it randomly selected an action A--it got some reward r and reached at the state S' it then again took an action randomly A'. Then it will update the Q value of (S, A) action pair based on the current estimate of Q(S,A), Q(S',A'), reward of action state-action pair (S,A) and the discount factor in SARSA. In contrast, in Q learning the Q value of (S,A) will be determined by the existing Q(S,A), the reward it actually received, the Q value of the best possible action can be taken at S' based on the current policy and the discount factor--is my understanding correct? "--is my understanding correct
+
+Teacher C:
+<img width="1630" height="782" alt="image" src="https://github.com/user-attachments/assets/9c6cbeb4-9494-4e90-8c2c-f1e93b2bcbd7" />
+<img width="1734" height="686" alt="image" src="https://github.com/user-attachments/assets/7971b861-9926-4b84-be9c-2fd519595d56" />
+<img width="1714" height="356" alt="image" src="https://github.com/user-attachments/assets/e1accc02-6b2a-4968-9b20-6e437203b0ac" />
+
+Student1: "So let's suppose Robot was a state S and it randomly selected an action A--it got some reward r and reached at the state S' it then again took an action randomly A'. Then it will update the Q value of (S, A) action pair based on the current estimate of Q(S,A), Q(S',A'), reward of action state-action pair (S,A) and the discount factor in SARSA. In contrast, in Q learning the Q value of (S,A) will be determined by the existing Q(S,A), the reward it actually received, the Q value of the best possible action can be taken at S' based on the current policy and the discount factor--is my understanding correct? "--is my understanding correct
+
+Teacher G:
+
+<img width="1744" height="806" alt="image" src="https://github.com/user-attachments/assets/c5026f8f-2533-4b6c-8280-680f1260926f" />
