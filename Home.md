@@ -123,7 +123,7 @@ Practicals
 
 Implement REINFORCE on ContinuousMountainCar
 
-Week 9: Actor–Critic Architectures
+[Week 9: Actor–Critic Architectures](https://github.com/igheyas/Reinforcement-Learning/wiki/Actor-Critic-Architecture)
 Topics
 
 Advantage Actor–Critic (A2C / A3C)
