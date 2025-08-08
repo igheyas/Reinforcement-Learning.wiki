@@ -34,3 +34,43 @@ Teacher C:
 <img width="1644" height="838" alt="image" src="https://github.com/user-attachments/assets/7cd0bde1-1f84-4be7-a36a-c359cd9c0709" />
 <img width="1664" height="852" alt="image" src="https://github.com/user-attachments/assets/b4e35c78-fc74-4b05-896d-573e45320886" />
 <img width="1720" height="676" alt="image" src="https://github.com/user-attachments/assets/b2474ec6-edbb-4997-ab45-b2908b885a90" />
+
+
+Student: explain REINFORCE algorithm step by step
+
+
+Teacher C:
+<img width="1646" height="1006" alt="image" src="https://github.com/user-attachments/assets/f38fe9ad-b335-4fba-855b-8f290bc5d31f" />
+
+<img width="1572" height="1008" alt="image" src="https://github.com/user-attachments/assets/76f0d3e0-df1d-4db2-8970-2036b23475b7" />
+<img width="1364" height="422" alt="image" src="https://github.com/user-attachments/assets/192433a7-b1c0-4d6a-ae49-c468fc1c9dee" />
+<img width="1200" height="696" alt="image" src="https://github.com/user-attachments/assets/9921073b-d5ec-4a7a-995b-3912b49a4d2c" />
+<img width="1526" height="890" alt="image" src="https://github.com/user-attachments/assets/e5005e4c-36e9-4d11-8498-332460075b78" />
+
+# Pseudocode for REINFORCE
+
+```bash
+for episode in range(num_episodes):
+    # Generate an episode
+    episode_data = []
+    state = env.reset()
+    done = False
+    while not done:
+        action = sample_from_policy(state, theta)
+        next_state, reward, done = env.step(action)
+        episode_data.append((state, action, reward))
+        state = next_state
+    
+    # Compute returns
+    returns = []
+    G = 0
+    for _, _, reward in reversed(episode_data):
+        G = reward + gamma * G
+        returns.insert(0, G)  # insert at front
+
+    # Update policy parameters
+    for (state, action, _), Gt in zip(episode_data, returns):
+        grad_log_policy = compute_grad_log_policy(state, action, theta)
+        theta += alpha * grad_log_policy * Gt
+
+```
