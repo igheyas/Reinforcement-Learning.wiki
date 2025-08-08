@@ -52,3 +52,8 @@ for each worker:
         update(critic, critic_loss)
 
 ```
+
+Teacher G:
+<img width="1678" height="470" alt="image" src="https://github.com/user-attachments/assets/43143de6-b260-4432-a684-d8c112e19921" />
+<img width="1594" height="626" alt="image" src="https://github.com/user-attachments/assets/dbc7e417-338c-437e-8bdf-8a97d1d96ab3" />
+<img width="1662" height="654" alt="image" src="https://github.com/user-attachments/assets/d058cb4d-e8c1-45ef-babe-2257a353220c" />
