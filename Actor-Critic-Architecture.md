@@ -57,3 +57,104 @@ Teacher G:
 <img width="1678" height="470" alt="image" src="https://github.com/user-attachments/assets/43143de6-b260-4432-a684-d8c112e19921" />
 <img width="1594" height="626" alt="image" src="https://github.com/user-attachments/assets/dbc7e417-338c-437e-8bdf-8a97d1d96ab3" />
 <img width="1662" height="654" alt="image" src="https://github.com/user-attachments/assets/d058cb4d-e8c1-45ef-babe-2257a353220c" />
+<img width="1734" height="1030" alt="image" src="https://github.com/user-attachments/assets/0b57a983-b2ee-4e53-bbac-2aaddb1eb66f" />
+<img width="1590" height="284" alt="image" src="https://github.com/user-attachments/assets/7789f3a7-2555-4e0e-8cb4-a8c7f6a3d529" />
+<img width="1616" height="818" alt="image" src="https://github.com/user-attachments/assets/6a81ddd3-b271-4916-b53a-fcf69a0f2b6a" />
+<img width="724" height="164" alt="image" src="https://github.com/user-attachments/assets/264d5759-c00f-4896-ae79-656f78a06714" />
+
+```bash
+for each iteration:
+    for each worker in parallel:  # Synchronous parallelization
+        reset environment
+        while not done:
+            a = sample from π_θ(s)  # Actor selects action
+            s', r, done = env.step(a)
+            store (s, a, r, s')
+            s = s'
+    
+    # After all workers finish
+    for each trajectory:
+        compute n-step returns G
+        compute advantages A = G - V_φ(s)
+    
+    # Actor update
+    loss_actor = -mean( log π_θ(a|s) * A + β * entropy(π_θ(s)) )
+    optimize θ to minimize loss_actor
+    
+    # Critic update
+    loss_critic = mean( (G - V_φ(s))^2 )
+    optimize φ to minimize loss_critic
+```
+
+<img width="1458" height="688" alt="image" src="https://github.com/user-attachments/assets/d343374b-ccc9-41f8-8168-6fe13e30a493" />
+<img width="1724" height="844" alt="image" src="https://github.com/user-attachments/assets/c2d1614f-028b-478b-8a71-03b22a67e6dc" />
+<img width="1748" height="854" alt="image" src="https://github.com/user-attachments/assets/ee678974-0b3d-4832-af56-5f61e65f6f8d" />
+
+
+```bash
+# Global shared networks: θ_global, φ_global
+
+def worker_thread():
+    θ_local = copy(θ_global)
+    φ_local = copy(φ_global)
+    while not done:
+        reset environment
+        for t in 1 to t_max:  # Short rollout
+            a = sample from π_θ_local(s)
+            s', r, done = env.step(a)
+            store (s, a, r, s')
+            s = s'
+            if t == t_max or done:
+                # Compute advantages and returns
+                R = V_φ_local(s') if not done else 0
+                for i in reversed(range(len(trajectory))):
+                    R = r_i + γ * R
+                    A_i = R - V_φ_local(s_i)
+                
+                # Compute gradients
+                grad_θ = policy_gradient(θ_local, trajectory, A)
+                grad_φ = value_gradient(φ_local, trajectory, R)
+                
+                # Async update global
+                apply_grad_to_global(θ_global, grad_θ)
+                apply_grad_to_global(φ_global, grad_φ)
+                
+                # Resync local
+                θ_local = copy(θ_global)
+                φ_local = copy(φ_global)
+                break
+```
+<img width="1348" height="788" alt="image" src="https://github.com/user-attachments/assets/6af873f5-8b33-49ab-bdec-f348cc20ab88" />
+<img width="1552" height="942" alt="image" src="https://github.com/user-attachments/assets/0d2329e7-2351-4fa1-8e01-c2e2f244ee76" />
+<img width="1618" height="718" alt="image" src="https://github.com/user-attachments/assets/0fad2a70-bb84-41d0-947c-c8b33bec594c" />
+
+Student: "Critic Update: The Critic (value function V_φ(s), with parameters φ) is updated to minimize the squared TD error: (r + γ V_φ(s') - V_φ(s))^2." What id TD error--can you explain the equation symbol by symbol
+
+
+Teacher G:
+
+<img width="1626" height="710" alt="image" src="https://github.com/user-attachments/assets/d7b1c192-f449-4a7f-8cc8-fda59b5e53f3" />
+<img width="1792" height="894" alt="image" src="https://github.com/user-attachments/assets/dc4bdced-7979-446d-9060-b2b809c17a80" />
+<img width="1658" height="768" alt="image" src="https://github.com/user-attachments/assets/871234c0-1f60-4289-aca2-1f2d631e0092" />
+<img width="1678" height="546" alt="image" src="https://github.com/user-attachments/assets/fd770a57-42af-4f48-9c6d-8e66251a7c65" />
+<img width="1652" height="622" alt="image" src="https://github.com/user-attachments/assets/d18b6a85-7853-46f9-b5fd-48346867b309" />
+
+Student: "The Actor optimizes the policy parameters θ using policy gradients: ∇_θ J(θ) ≈ E[∇_θ log π_θ(a|s) * " Please explain the above equation symbol by symbol
+
+
+Teacher G:
+
+<img width="1710" height="920" alt="image" src="https://github.com/user-attachments/assets/44d2ada9-538c-46ef-ba23-e4171ba0ce0f" />
+<img width="1800" height="1036" alt="image" src="https://github.com/user-attachments/assets/89a95718-0efa-4009-9c51-80e2c80c8ef3" />
+<img width="1620" height="970" alt="image" src="https://github.com/user-attachments/assets/99cdbcea-f304-4d22-97b1-06092aac0771" />
+<img width="1736" height="776" alt="image" src="https://github.com/user-attachments/assets/9509d9fa-20e7-4d54-b4a5-d1563a074849" />
+
+Student: can you explain actor's and critic's update functions/rules in plain english? what factors --each update function takes into account
+
+
+Teacher G:
+<img width="1702" height="850" alt="image" src="https://github.com/user-attachments/assets/81575884-a014-4870-b4ab-45b585a771f6" />
+<img width="1712" height="998" alt="image" src="https://github.com/user-attachments/assets/cdd19dd0-ab84-4d5f-8d52-60b28959c508" />
+<img width="1714" height="812" alt="image" src="https://github.com/user-attachments/assets/c0ee69a8-13f3-4ffb-b83f-8a9bfed5508e" />
+<img width="1604" height="876" alt="image" src="https://github.com/user-attachments/assets/1d96b269-9bb7-4bf5-aea8-3be1e4206515" />
+<img width="1598" height="200" alt="image" src="https://github.com/user-attachments/assets/9bc0484e-65b2-4d6a-ab7e-bfd62ea64bd8" />
