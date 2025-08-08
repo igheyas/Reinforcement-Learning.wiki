@@ -45,3 +45,14 @@ Teacher P:
 <img width="1514" height="462" alt="image" src="https://github.com/user-attachments/assets/60847893-892d-4076-ae15-27b9c8980da2" />
 <img width="1330" height="566" alt="image" src="https://github.com/user-attachments/assets/4b4c23df-2907-4425-8eac-153d5a336ab5" />
 <img width="1370" height="626" alt="image" src="https://github.com/user-attachments/assets/9193e72d-2248-4eed-8be0-89711486f64c" />
+
+Teacher L
+<img width="1616" height="694" alt="image" src="https://github.com/user-attachments/assets/e566a4d1-9c6e-4d0d-940f-d5d45d7308f6" />
+<img width="1616" height="880" alt="image" src="https://github.com/user-attachments/assets/7e1cfd51-f802-472b-9a4d-4d0fc539ccbd" />
+<img width="1704" height="814" alt="image" src="https://github.com/user-attachments/assets/88b37f87-87ad-449c-994f-ade1a03540cd" />
+<img width="1672" height="864" alt="image" src="https://github.com/user-attachments/assets/37d0fbc9-75c7-4d4a-8910-18e777496cb6" />
+<img width="1652" height="882" alt="image" src="https://github.com/user-attachments/assets/319d3cb7-7469-4cd4-8782-698ec2fa9efb" />
+<img width="1654" height="826" alt="image" src="https://github.com/user-attachments/assets/52664f00-0740-453e-a299-978ede1fcdbd" />
+<img width="1548" height="842" alt="image" src="https://github.com/user-attachments/assets/e4ed9d30-3968-42d0-9271-4c53388acb74" />
+<img width="1680" height="898" alt="image" src="https://github.com/user-attachments/assets/c0f73301-3d39-4de9-a3ce-3dade6e81e7e" />
+<img width="1688" height="1060" alt="image" src="https://github.com/user-attachments/assets/3a334788-dc0a-4f62-9642-698f4a59b682" />
