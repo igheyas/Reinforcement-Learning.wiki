@@ -138,7 +138,7 @@ Practicals
 
 Compare DDPG vs A2C on Pendulum-v0
 
-Week 10: Proximal Policy Optimisation (PPO) & TRPO
+[Week 10: Proximal Policy Optimisation (PPO) & TRPO](https://github.com/igheyas/Reinforcement-Learning/wiki/Proximal-Policy-Optimisation)
 Topics
 
 Trust-region methods
