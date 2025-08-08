@@ -60,3 +60,14 @@ Student: what is prediction (LHS) and target calculation (RHS).
 <img width="1012" height="506" alt="image" src="https://github.com/user-attachments/assets/2caa0faf-5950-4ce9-8bef-34225135a571" />
 <img width="1754" height="536" alt="image" src="https://github.com/user-attachments/assets/6e2e8a27-1e18-4ab6-b8f6-e8dfd6ab8b95" />
 <img width="1632" height="686" alt="image" src="https://github.com/user-attachments/assets/7a114f6a-313b-4adb-ac23-ad8c7d857be0" />
+
+Student: explain ε-greedy exploration?
+
+Teacher C: 
+<img width="1586" height="654" alt="image" src="https://github.com/user-attachments/assets/8ab289fe-19f2-42b5-a0bc-ef7d9495f672" />
+
+<img width="1696" height="570" alt="image" src="https://github.com/user-attachments/assets/0e1bad0f-1836-40dc-a10b-7a92e034ddf1" />
+<img width="1528" height="512" alt="image" src="https://github.com/user-attachments/assets/05a5ef7f-c424-433b-a6ac-48a19c3abf1c" />
+<img width="1408" height="732" alt="image" src="https://github.com/user-attachments/assets/6815d9a1-3ad9-4624-beb3-43f21ddf5eae" />
+<img width="1688" height="788" alt="image" src="https://github.com/user-attachments/assets/2d731dc3-1713-4a76-bc1e-a100f0362370" />
+
