@@ -3,7 +3,7 @@ Topics
 
 Advantage Actor–Critic (A2C / A3C)
 
-Deterministic Policy Gradient (DDPG)
+[Deterministic Policy Gradient (DDPG)](https://github.com/igheyas/Reinforcement-Learning/wiki/DPG)
 
 
 Student: Teach me Actor–Critic Architectures
