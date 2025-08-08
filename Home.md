@@ -89,7 +89,7 @@ Practicals
 Implement linear-TD on MountainCar
 
 Part II: Deep Reinforcement Learning (Weeks 7–12)
-Week 7: Deep Q-Networks (DQN)
+[Week 7: Deep Q-Networks (DQN)](https://github.com/igheyas/Reinforcement-Learning/wiki/DQN)
 Topics
 
 Experience replay, target networks
