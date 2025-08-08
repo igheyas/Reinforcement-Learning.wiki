@@ -108,7 +108,7 @@ Practicals
 
 Train a DQN on CartPole and Atari Pong using PyTorch
 
-Week 8: Policy Gradient Methods
+[Week 8: Policy Gradient Methods](https://github.com/igheyas/Reinforcement-Learning/wiki/Policy-Gradient-Methods)
 Topics
 
 REINFORCE algorithm
