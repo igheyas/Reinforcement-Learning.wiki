@@ -158,3 +158,19 @@ Teacher G:
 <img width="1714" height="812" alt="image" src="https://github.com/user-attachments/assets/c0ee69a8-13f3-4ffb-b83f-8a9bfed5508e" />
 <img width="1604" height="876" alt="image" src="https://github.com/user-attachments/assets/1d96b269-9bb7-4bf5-aea8-3be1e4206515" />
 <img width="1598" height="200" alt="image" src="https://github.com/user-attachments/assets/9bc0484e-65b2-4d6a-ab7e-bfd62ea64bd8" />
+
+
+Student:
+can you teach me:  Actor–Critic Architectures Topics
+
+Advantage Actor–Critic (A2C / A3C):
+
+Teacher L:
+<img width="1710" height="406" alt="image" src="https://github.com/user-attachments/assets/441fe6e9-41b7-4f1b-bfd3-ae89e5c75f62" />
+
+<img width="1714" height="802" alt="image" src="https://github.com/user-attachments/assets/e4bd23d7-195e-48b6-9e21-289e74fc992d" />
+<img width="1670" height="418" alt="image" src="https://github.com/user-attachments/assets/b6a326c0-ead1-4d0f-9b15-b3f9bcf23f27" />
+<img width="1684" height="922" alt="image" src="https://github.com/user-attachments/assets/9e34fbfc-9860-46bd-a7e3-4d9e2cd33b75" />
+<img width="1734" height="942" alt="image" src="https://github.com/user-attachments/assets/edd012e8-2ea4-4237-82d0-ec46069621ee" />
+<img width="1736" height="946" alt="image" src="https://github.com/user-attachments/assets/69b2affe-583e-43df-b9cd-9b632dc88dde" />
+<img width="1680" height="900" alt="image" src="https://github.com/user-attachments/assets/55bee9bb-cd3c-4449-982c-a843492fa051" />
