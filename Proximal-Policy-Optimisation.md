@@ -35,3 +35,10 @@ Teacher C:
 <img width="1536" height="960" alt="image" src="https://github.com/user-attachments/assets/5352a4c9-89db-409d-842c-8dde4cb75a8c" />
 <img width="1606" height="726" alt="image" src="https://github.com/user-attachments/assets/74bf9a07-e615-4fd3-b1a1-228d1847598d" />
 <img width="1708" height="626" alt="image" src="https://github.com/user-attachments/assets/a5bf1f0a-2b01-428e-a650-cb695cc1f405" />
+
+Student: Does TRPO say if Kullback divergence of the new policy needs to be greater than new policy then the old policy will be kept and no update will be made?
+
+Teacher C
+<img width="1626" height="730" alt="image" src="https://github.com/user-attachments/assets/2b4f34c9-18d5-43fe-94c7-de4688bc87f7" />
+<img width="1728" height="770" alt="image" src="https://github.com/user-attachments/assets/32f341ce-1ef2-4175-91e6-88559520a6c1" />
+<img width="1856" height="914" alt="image" src="https://github.com/user-attachments/assets/22056027-d5dc-4d2e-9231-125e876856d1" />
