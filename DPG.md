@@ -1,0 +1,28 @@
+# Deterministic Policy Gradient (DDPG)
+
+Teacher C:
+<img width="1940" height="936" alt="image" src="https://github.com/user-attachments/assets/f2eb576b-5f7d-46fb-a1a5-a8386cc5c3f2" />
+<img width="1428" height="682" alt="image" src="https://github.com/user-attachments/assets/028c6d28-d87f-4c54-9787-68d647ddb9d0" />
+<img width="1702" height="854" alt="image" src="https://github.com/user-attachments/assets/545cd02e-6752-4de0-9bc6-0a6e21f93d92" />
+<img width="1564" height="988" alt="image" src="https://github.com/user-attachments/assets/03c31f56-2996-4082-a299-d921cf6c7b1f" />
+<img width="1660" height="992" alt="image" src="https://github.com/user-attachments/assets/6ce9a612-8a14-4b28-867c-94fa65bed9ed" />
+<img width="1610" height="990" alt="image" src="https://github.com/user-attachments/assets/50d25cdc-75d4-4179-860d-84e94c30b075" />
+<img width="1684" height="662" alt="image" src="https://github.com/user-attachments/assets/31fcf3fe-f4bd-4314-8fbc-9af8b85de42c" />
+---
+<img width="1236" height="628" alt="image" src="https://github.com/user-attachments/assets/4a68af10-0be7-4429-a413-c6a7df67d264" />
+<img width="1362" height="430" alt="image" src="https://github.com/user-attachments/assets/f2293e5f-0a71-4bf2-8a07-c6a0f2fbb0da" />
+<img width="1726" height="740" alt="image" src="https://github.com/user-attachments/assets/4902f1c6-6a28-4e33-bc77-79a591ca69b2" />
+<img width="1546" height="430" alt="image" src="https://github.com/user-attachments/assets/4a5fb5d8-1586-4dbd-b916-1de3bb317e76" />
+<img width="1750" height="942" alt="image" src="https://github.com/user-attachments/assets/861809a6-2698-4d6a-b256-65998cb7a96d" />
+<img width="1698" height="670" alt="image" src="https://github.com/user-attachments/assets/ca3ac72e-57b7-42c1-941e-95b7c8ce9813" />
+
+---
+<img width="1622" height="616" alt="image" src="https://github.com/user-attachments/assets/78e58bcd-ffea-4c4e-ad5d-f0f83234ca05" />
+<img width="1760" height="880" alt="image" src="https://github.com/user-attachments/assets/7ee724a7-f390-4e23-ac62-91cd5a9277c0" />
+<img width="1626" height="906" alt="image" src="https://github.com/user-attachments/assets/55004f13-2a7e-4063-8093-c64bd92354ba" />
+<img width="1656" height="896" alt="image" src="https://github.com/user-attachments/assets/af95db8d-ecb1-4f5a-b30a-e1e5c8e0ac6b" />
+<img width="1842" height="992" alt="image" src="https://github.com/user-attachments/assets/86f99bf8-4d62-405c-b680-ef0a58dd3468" />
+<img width="1632" height="610" alt="image" src="https://github.com/user-attachments/assets/08d86b57-e2da-4eb0-b485-2842a8d65e3a" />
+<img width="1256" height="582" alt="image" src="https://github.com/user-attachments/assets/27cdab14-51a4-45d7-8248-daddf70cf91a" />
+---
+<img width="1792" height="890" alt="image" src="https://github.com/user-attachments/assets/30b7b92d-d1c8-4bbf-8784-d4ebca5c039e" />
