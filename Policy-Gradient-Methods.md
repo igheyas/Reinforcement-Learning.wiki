@@ -74,3 +74,23 @@ for episode in range(num_episodes):
         theta += alpha * grad_log_policy * Gt
 
 ```
+
+
+Studen: Now teach me Variance reduction (baseline functions) in Policy Gradient Methods
+
+Teacher C:
+<img width="1788" height="798" alt="image" src="https://github.com/user-attachments/assets/7518a234-d683-4c82-9684-bac3bc612dc5" />
+<img width="1382" height="666" alt="image" src="https://github.com/user-attachments/assets/5b5c8eaf-d256-46a6-8788-ffa4671b4129" />
+<img width="1232" height="466" alt="image" src="https://github.com/user-attachments/assets/a80e2d93-cfd1-44e6-a963-be8c182deffa" />
+<img width="1364" height="590" alt="image" src="https://github.com/user-attachments/assets/ff222bfb-695f-43d3-8d07-0531835d8f39" />
+<img width="1458" height="724" alt="image" src="https://github.com/user-attachments/assets/daafac8f-31e9-4cad-af77-c7408ed28ad9" />
+<img width="1682" height="714" alt="image" src="https://github.com/user-attachments/assets/13a992f2-927f-4862-bf47-dfc617f3644c" />
+<img width="1704" height="728" alt="image" src="https://github.com/user-attachments/assets/2f0f25f8-80ed-4f83-a5a3-d3517578da46" />
+
+Teacher P:
+<img width="1618" height="726" alt="image" src="https://github.com/user-attachments/assets/6e0c1876-c16b-4350-a88b-9a87eef57448" />
+<img width="1702" height="654" alt="image" src="https://github.com/user-attachments/assets/71b3507c-9d5d-4c92-8304-fa1985179680" />
+<img width="1708" height="672" alt="image" src="https://github.com/user-attachments/assets/2fc56569-ffb3-4c1e-9ff5-972c951aa178" />
+<img width="1550" height="744" alt="image" src="https://github.com/user-attachments/assets/18b14d18-4179-44b5-8ad0-7a8b5b035911" />
+<img width="1682" height="812" alt="image" src="https://github.com/user-attachments/assets/21f7e8b1-46a7-4ad4-a18b-ef5396c26d9d" />
+
