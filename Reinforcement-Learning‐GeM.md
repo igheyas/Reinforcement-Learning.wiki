@@ -110,3 +110,10 @@ Auto-discovered RL (e.g., DiscoRL): A 2025/2026 trend where we use AI to invent 
 <img width="1614" height="410" alt="image" src="https://github.com/user-attachments/assets/67d0e9ca-8032-400e-8f42-684625570cec" />
 
 pppppppppppppppppppppppppppppppppppppppppppppppppppppppp
+
+
+<img width="1560" height="678" alt="image" src="https://github.com/user-attachments/assets/273b2e11-2734-449a-8466-5392a20a5c6f" />
+<img width="1584" height="706" alt="image" src="https://github.com/user-attachments/assets/f31a040f-0419-4b8c-8a42-b07ff229efbf" />
+<img width="1458" height="324" alt="image" src="https://github.com/user-attachments/assets/c177b656-82cc-4759-bfb4-5aa67b9b2095" />
+<img width="1582" height="564" alt="image" src="https://github.com/user-attachments/assets/1e88a31e-894b-4447-b210-2f7b2d79ab38" />
+
