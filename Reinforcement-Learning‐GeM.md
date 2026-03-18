@@ -107,5 +107,6 @@ Hierarchical RL: Breaking a massive goal (e.g., "Build a house") into sub-goals 
 Auto-discovered RL (e.g., DiscoRL): A 2025/2026 trend where we use AI to invent new RL update equations that are better than the ones humans (like Bellman) wrote.
 
 
+<img width="1614" height="410" alt="image" src="https://github.com/user-attachments/assets/67d0e9ca-8032-400e-8f42-684625570cec" />
 
 pppppppppppppppppppppppppppppppppppppppppppppppppppppppp
